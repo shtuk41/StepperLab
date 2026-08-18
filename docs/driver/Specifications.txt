@@ -1,0 +1,21 @@
+WWZMDiB 6Pcs DRV8833 DC Motor Driver Controller Board 1.5A Dual H Bridge
+
+        H-bridge
+IN1 ──> [       ] ── OUT1 ── A+ 
+IN2 ──> [       ] ── OUT2 ── A-
+
+| IN1 | IN2 | Voltage across A+ → A− |
+| --- | --- | ---------------------- |
+| 1   | 0   | +V                     |
+| 0   | 1   | −V                     |
+| 0   | 0   | 0 V                    |
+| 1   | 1   | 0 V / brake            |
+
+
+        Coil A             Coil B
+     ┌─────────┐        ┌─────────┐
+IN1 ─┤ H       ├─ OUT1  IN3 ─┤ H       ├─ OUT3
+IN2 ─┤ bridge  ├─ OUT2  IN4 ─┤ bridge  ├─ OUT4
+     └─────────┘        └─────────┘
+          │                    │
+        A coil               B coil

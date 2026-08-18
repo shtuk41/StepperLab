@@ -1,0 +1,26 @@
+Description
+Report this item or seller
+10mm 2 Phase 4 Wire Linear Screw Stepper Motor 18° Step Angle 53Ω Phase Resistance 32mm Stroke Metal Slide Table Stepper Motor
+
+Specifications:
+Stepping angle: 18 degrees
+
+Series resistance: 53 ohms
+
+Travel distance: 32mm
+
+The motor output is a pin, and you need to solder the wires yourself. The soldering process should be fast and accurate. The stepper motor is a two-phase four-wire type. The screw rod slider travel distance is 32mm. When the screw rod rotates one full turn, the copper slider moves approximately 0.4mm
+
+
+Note:
+
+1.Due to the light and screen difference, the item's color may be slightly different from the pictures.
+
+2.Please allow 1mm-1cm differences due to manual measurement.
+
+
+
+Package includes:
+
+1x Stepper Motor 
+
